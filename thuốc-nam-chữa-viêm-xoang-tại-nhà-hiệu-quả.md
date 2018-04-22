@@ -1,8 +1,6 @@
 Viêm xoang là tình trạng màng niêm mạc các hốc xoang trong mũi bị nhiễm trùng, dị ứng dẫn tới phù nề làm thu hẹp đường kính các lỗ xoang, lúc này mủ và dịch viêm sẽ ứ đọng trong xoang do không thoát được ra ngoài gây đau nhức, khốn khổ cho người bệnh.
 
-Viêm xoang khi ở thể nhẹ thường khó phát hiện vì triệu chứng khá đơn độc, nhưng khi bệnh đã trở nặng thì các triệu chứng ngày càng rõ rệt hơn.
-[chữa viêm xoang bằng thuốc nam](https://www.youtube.com/watch?v=7lH4rwCRwE0)
-Dưới đây là những biểu hiện cụ thể của bệnh:
+Viêm xoang khi ở thể nhẹ thường khó phát hiện vì triệu chứng khá đơn độc, nhưng khi bệnh đã trở nặng thì các triệu chứng ngày càng rõ rệt hơn.Dưới đây là những biểu hiện cụ thể của bệnh:
 
 Đau nhức vùng xoang bị viêm
 
